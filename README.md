@@ -1,16 +1,16 @@
-## Hi there 👋
+# Olá, eu sou o Henrique Guterres 👋
 
-<!--
-**rickhfg/rickhfg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na UNIASSELVI (Viamão / Porto Alegre - RS), focado em **TI, Suporte Técnico, QA (Testes) e Desenvolvimento Backend**.
 
-Here are some ideas to get you started:
+### 🔎 Projeto em destaque
+- **[OmniAI](https://github.com/rickhfg/OmniAI)** — Proxy HTTP local em Python (Flask) e JavaScript compatível com o contrato OpenAI, com adaptação para múltiplos provedores (OpenAI, Anthropic, OpenRouter, DeepSeek e Gemini), streaming via SSE, autenticação Bearer, cliente CLI, dashboard local de métricas e suíte de testes automatizados com CI no GitHub Actions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tecnologias e ferramentas
+- **Linguagens & Web:** Python, JavaScript, HTML, CSS, JSON
+- **APIs & Redes:** Flask, REST, HTTP/HTTPS, SSE, autenticação Bearer
+- **Qualidade & Automação:** `unittest`, testes de regressão, Git, GitHub Actions (CI), PowerShell/CLI
+- **Idiomas:** Português (nativo) e Inglês (avançado)
+
+### 📫 Contato
+- LinkedIn: [linkedin.com/in/henrique-guterres](https://linkedin.com/in/henrique-guterres)
+- E-mail: rickguterres@gmail.com
